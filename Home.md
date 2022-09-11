@@ -1,1 +1,3 @@
-Welcome to the .dot wiki!
+# Welcome to the .dot wiki!
+
+こんにちは
